@@ -2,7 +2,7 @@
 
 The goal of this documentation is to show an overview of the YeelightAPI.
 
-To use this API, on your device you need to enable "**LAN Control**"
+To use this API, on your device you need to enable ["**LAN Control**"](https://www.yeelight.com/faqs/lan_control)
 
 **YeelightAPI** is based on [Yeelight Third-party Control Protocol](http://sabaka.net).
 
