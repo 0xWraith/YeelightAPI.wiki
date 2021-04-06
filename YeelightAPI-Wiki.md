@@ -1,0 +1,26 @@
+# Introduction
+
+The goal of this documentation is to show an overview of the YeelightAPI.
+
+To use this API, on your device you need to enable "**LAN Control**"
+
+**YeelightAPI** is based on [Yeelight Third-party Control Protocol](http://sabaka.net).
+
+# Constructor
+First of all, you need to instantiate your device with the following parameters:
+
+```java
+public class Main
+{
+    public static void main(String[] args) 
+    {
+        YeelightBulb bulb = new YeelightBulb("192.168.0.100");
+    }
+}
+```
+
+# Methods
+
+```java
+//Working on it
+```
